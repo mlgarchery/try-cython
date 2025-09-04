@@ -1,4 +1,4 @@
-# Hello Cython Example
+# Fast Fibonacci with Cython syntax (using a .pyx file)
 
 ## Build
 
